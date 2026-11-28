@@ -5,6 +5,7 @@ Provides filesystem paths, channel mapping and other settings.
 
 import os
 import tempfile
+import seaborn as sns
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
@@ -50,6 +51,7 @@ RANDOM_SEED: int = 42
 ALL_MOBILITIES: bool = True
 DEFAULT_LIMIT_SUBJECTS: int = 3
 INGESTION_SCHEMA_VERSION: str = "1.0.0"
+COLOR_PALETTE = sns.color_palette("pastel")
 
 # ===================================================
 # 3. MOABB dataset and paradigm settings
